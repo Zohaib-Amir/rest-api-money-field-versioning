@@ -1,0 +1,35 @@
+{
+  "name": "rest-api-money-field-versioning",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Orders API that moves a float total to integer minor units in v2 while v1 keeps its contract",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "test": "vitest run",
+    "demo": "tsx scripts/demo.ts",
+    "demo:break": "vitest run test/v1.contract.test.ts --mode break",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fastify": "5.12.10",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "ajv": "8.20.0",
+    "jsdom": "29.1.1",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2",
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
+  }
+}
